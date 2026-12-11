@@ -13,15 +13,15 @@ public class Scissors {
     public boolean iscrashing;
 
     public Scissors(int pXpos, int pYpos) {
-        this.xpos = pXpos;
-        this.ypos = pYpos;
-        this.dx = (int)(Math.random() * (double)10.0F + (double)1.0F);
-        this.dy = (int)(Math.random() * (double)10.0F + (double)1.0F);
-        this.width = 50;
-        this.height = 50;
-        this.isAlive = true;
-        this.hitbox = new Rectangle(this.xpos, this.ypos, this.width, this.height);
-        this.iscrashing = false;
+        xpos = pXpos;
+        ypos = pYpos;
+        dx = (int)(Math.random() * 10. + 1.);
+        dy = (int)(Math.random() * (double)10 + (double)1);
+        width = 50;
+        height = 50;
+        isAlive = true;
+        hitbox = new Rectangle(xpos, ypos, width, height);
+        iscrashing = false;
     }
 
     public void moveS() {
@@ -42,7 +42,7 @@ public class Scissors {
 
         }
 
-        if (ypos > 700 - this.height) {
+        if (ypos > 700 - height) {
 
         }
 
