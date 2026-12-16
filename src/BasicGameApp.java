@@ -97,6 +97,7 @@ public class BasicGameApp implements Runnable {
             paper6 = new Paper( 2000,2000);
         }
         if (numPaper == 3) {
+            paper2 = new Paper((int)(Math.random() * (double)900.0 + (double)1.0), (int)(Math.random() * (double)600.0 + (double)1.0));
             paper3 = new Paper( 2000,2000);
             paper4 = new Paper( 2000,2000);
             paper5 = new Paper( 2000,2000);
